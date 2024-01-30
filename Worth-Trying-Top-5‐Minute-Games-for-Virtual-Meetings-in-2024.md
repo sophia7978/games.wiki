@@ -74,4 +74,4 @@ In virtual meetings, people might only tidy up the visible parts of their hair a
 
 With just 5 minute games for online meetings, your virtual meeting will become lively and more memorable. Try the mentioned games – simple yet surprisingly effective, they are sure to bring a delightful twist to your experience. For more ideas for 5 minute games for virtual meetings, check out Pickanevent now!
 
-Written by [wordcloudfree.com](https://wordcloudfree.com)
+Written by [pickanevent.com](https://pickanevent.com)
